@@ -2,7 +2,7 @@
 
 This configration file opts for MySQL 5.6 and 5.7.
 If you have any problem, dont hesitate to concact me.
-Let us make an optimal MySQL configuration file template for product enviroment.
+Let us make an optimal MySQL configuration file template for product environment.
 
 I assume the MySQL Server as followings. You should tune the variables according to your server. 
 
